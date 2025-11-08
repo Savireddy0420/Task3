@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background styling */
+body {
+  background: linear-gradient(120deg, #6dd5fa, #2980b9);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main box styling */
+.container {
+  background: #fff;
+  width: 600px;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Input form layout */
+.form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 40%;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #1c5d8a;
+}
+
+/* Clear button style */
+#clearBtn {
+  background-color: #c0392b;
+  margin-top: 10px;
+}
+
+#clearBtn:hover {
+  background-color: #96281b;
+}
+
+/* Transaction list styles */
+ul {
+  list-style: none;
+  margin: 10px 0;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 0;
+}
+
+/* Each list item */
+li {
+  background-color: #f4f4f4;
+  border-left: 6px solid;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li span {
+  flex: 1;
+  text-align: left;
+}
+
+/* Colors for income and expense */
+.income {
+  border-color: #27ae60;
+  color: #27ae60;
+}
+
+.expense {
+  border-color: #c0392b;
+  color: #c0392b;
+}
+
+/* Delete button for list items */
+.delete-btn {
+  background-color: #e74c3c;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 5px 8px;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Balance display box */
+.balance {
+  background: #ecf0f1;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 18px;
+  margin-top: 15px;
+}
